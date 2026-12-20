@@ -64,10 +64,14 @@ export default function SimilarityComparePanel({ dim, onShowcaseError }) {
       });
       setResult(res);
     } catch (err) {
-      if (err.isShowcaseOnly && onShowcaseError) {
-        onShowcaseError(err.message);
+      if (err.isShowcaseOnly) {
+        if (onShowcaseError) onShowcaseError(err.message);
+        setError(
+          'Real-time inference is currently in On-Demand Standby Mode to conserve cloud compute. You can explore verified results in Benchmarks and 2D Vector Space, or request a live session via Connect.'
+        );
+      } else {
+        setError(err.message);
       }
-      setError(err.message);
     } finally {
       setLoading(false);
     }

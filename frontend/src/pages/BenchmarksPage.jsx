@@ -37,7 +37,6 @@ const FALLBACK_PER_DIM = Object.fromEntries(
 
 export default function BenchmarksPage() {
   const [data, setData] = useState(null);
-  const [offlineNote, setOfflineNote] = useState(false);
 
   useEffect(() => {
     let active = true;
@@ -46,7 +45,7 @@ export default function BenchmarksPage() {
         if (active) setData(res);
       })
       .catch(() => {
-        if (active) setOfflineNote(true);
+        // Fallback summary metrics remain visible automatically.
       });
     return () => {
       active = false;
@@ -66,11 +65,6 @@ export default function BenchmarksPage() {
           mutedSuffix="test, and trust."
           lead="Every score below comes from unseen test sets — 1,379 human-rated sentence pairs and 300 questions searched over 3,000 passages. Nothing cherry-picked, nothing hidden."
         />
-        {offlineNote && (
-          <p className="mt-5 inline-block rounded-full bg-[#FEF9E7] px-5 py-2 font-mono text-xs text-[#9A6700]">
-            FastAPI offline — showing archived summary numbers. Run `make api` to load all 12 diagnostic pairs.
-          </p>
-        )}
       </SectionBand>
 
       <SectionBand tone="canvas" size="compact">

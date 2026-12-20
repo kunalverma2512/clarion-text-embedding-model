@@ -6,7 +6,7 @@ import DimensionSelector from '../components/playground/DimensionSelector';
 import SimilarityComparePanel from '../components/playground/SimilarityComparePanel';
 import SemanticSearchPanel from '../components/playground/SemanticSearchPanel';
 import TokenInspectorPanel from '../components/playground/TokenInspectorPanel';
-import { getHealth } from '../api/client';
+import { getHealth, STANDBY_MESSAGE } from '../api/client';
 
 const GUIDED_TIPS = [
   {
@@ -39,16 +39,12 @@ export default function PlaygroundPage() {
         if (!active) return;
         setHealth(res);
         if (!res.live_inference_enabled) {
-          setShowcaseMsg(
-            'Backend is currently running in Showcase Mode (LIVE_INFERENCE_ENABLED=false).'
-          );
+          setShowcaseMsg(STANDBY_MESSAGE);
         }
       })
       .catch(() => {
         if (!active) return;
-        setShowcaseMsg(
-          'FastAPI backend is not reachable at /api/v1. Run `make api` locally to run live inference with Clarion-E1.'
-        );
+        setShowcaseMsg(STANDBY_MESSAGE);
       });
     return () => {
       active = false;
@@ -68,14 +64,17 @@ export default function PlaygroundPage() {
 
           {health && (
             <div className="shrink-0 rounded-full bg-[#F4F0E4] px-5 py-2.5 font-mono text-xs text-[#1A1915]">
-              Device: <strong>{health.device}</strong> · Mode:{' '}
-              <strong
-                className={
-                  health.live_inference_enabled ? 'text-[#9A6700]' : 'text-[#6B675C]'
-                }
-              >
-                {health.mode}
-              </strong>
+              {health.live_inference_enabled ? (
+                <>
+                  Device: <strong>{health.device}</strong> · Mode:{' '}
+                  <strong className="text-[#9A6700]">Live Inference</strong>
+                </>
+              ) : (
+                <>
+                  Model: <strong>v1_trained (149M)</strong> · Status:{' '}
+                  <strong className="text-[#9A6700]">On-Demand Standby</strong>
+                </>
+              )}
             </div>
           )}
         </div>

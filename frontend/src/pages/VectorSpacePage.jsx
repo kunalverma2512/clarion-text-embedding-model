@@ -167,7 +167,7 @@ export default function VectorSpacePage() {
             <ShowcaseModeNotice detail={error.message} />
           ) : (
             <div className="rounded-[24px] bg-[#FEF9E7] p-5 text-sm text-[#1A1915]">
-              {error.message || 'Unable to load 2D projection. Start FastAPI (`make api`).'}
+              {error.message || 'Unable to load the 2D projection right now.'}
             </div>
           )
         ) : loading && !projection ? (

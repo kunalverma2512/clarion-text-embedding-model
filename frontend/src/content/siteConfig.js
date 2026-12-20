@@ -29,6 +29,6 @@ export const SITE_CONFIG = {
     ],
     githubUrl: 'https://github.com/kunalverma2512',
     linkedinUrl: 'https://www.linkedin.com/in/kunal-verma-596a76287/',
-    repoNote: 'TEX-EMBEDDING-MODEL / Clarion-E1 v1_trained',
+    repoNote: 'clarion-text-embedding-model / Clarion-E1 v1_trained',
   },
 };

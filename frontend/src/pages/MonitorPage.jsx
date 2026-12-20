@@ -62,7 +62,7 @@ export default function MonitorPage() {
         />
         {error && (
           <p className="mt-5 inline-block rounded-full bg-[#FEF9E7] px-5 py-2 font-mono text-xs text-[#9A6700]">
-            {error} — Start FastAPI (`make api`) to load live monitoring runs.
+            {error}
           </p>
         )}
       </SectionBand>
