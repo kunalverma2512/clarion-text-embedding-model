@@ -1,0 +1,93 @@
+{
+  "model_label": "v1_trained",
+  "backbone_name": "answerdotai/ModernBERT-base",
+  "run_id": "20261217_083301_eval_v1_trained",
+  "full_dim": 768,
+  "dims": [
+    768,
+    512,
+    256,
+    128,
+    64
+  ],
+  "per_dim": {
+    "768": {
+      "dim": 768,
+      "sts_spearman": 0.771761,
+      "sts_pearson": 0.779876,
+      "anisotropy": 0.261924,
+      "alignment": 0.231245,
+      "uniformity": -2.85594,
+      "recall@1": 0.267778,
+      "recall@5": 0.763889,
+      "recall@10": 0.943889,
+      "mrr@10": 0.493503,
+      "ndcg@10": 0.597935
+    },
+    "512": {
+      "dim": 512,
+      "sts_spearman": 0.769764,
+      "sts_pearson": 0.775515,
+      "anisotropy": 0.231122,
+      "alignment": 0.234694,
+      "uniformity": -2.961627,
+      "recall@1": 0.271111,
+      "recall@5": 0.765556,
+      "recall@10": 0.947222,
+      "mrr@10": 0.495671,
+      "ndcg@10": 0.599909
+    },
+    "256": {
+      "dim": 256,
+      "sts_spearman": 0.759295,
+      "sts_pearson": 0.763911,
+      "anisotropy": 0.209486,
+      "alignment": 0.234242,
+      "uniformity": -3.020589,
+      "recall@1": 0.266111,
+      "recall@5": 0.756111,
+      "recall@10": 0.933889,
+      "mrr@10": 0.489187,
+      "ndcg@10": 0.592537
+    },
+    "128": {
+      "dim": 128,
+      "sts_spearman": 0.753996,
+      "sts_pearson": 0.756832,
+      "anisotropy": 0.207529,
+      "alignment": 0.247025,
+      "uniformity": -2.995301,
+      "recall@1": 0.251111,
+      "recall@5": 0.766111,
+      "recall@10": 0.930556,
+      "mrr@10": 0.480448,
+      "ndcg@10": 0.585991
+    },
+    "64": {
+      "dim": 64,
+      "sts_spearman": 0.744656,
+      "sts_pearson": 0.74043,
+      "anisotropy": 0.196513,
+      "alignment": 0.243841,
+      "uniformity": -2.991726,
+      "recall@1": 0.246111,
+      "recall@5": 0.736667,
+      "recall@10": 0.900556,
+      "mrr@10": 0.468415,
+      "ndcg@10": 0.568196
+    }
+  },
+  "headline": {
+    "dim": 768,
+    "sts_spearman": 0.771761,
+    "sts_pearson": 0.779876,
+    "anisotropy": 0.261924,
+    "alignment": 0.231245,
+    "uniformity": -2.85594,
+    "recall@1": 0.267778,
+    "recall@5": 0.763889,
+    "recall@10": 0.943889,
+    "mrr@10": 0.493503,
+    "ndcg@10": 0.597935
+  }
+}

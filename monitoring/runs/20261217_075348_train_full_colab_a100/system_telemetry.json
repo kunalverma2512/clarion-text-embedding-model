@@ -1,0 +1,22 @@
+{
+  "run_id": "20261217_075348_train_full_colab_a100",
+  "stage": "train_full_colab_a100",
+  "status": "completed",
+  "error": null,
+  "started_at": "2026-12-17T07:53:48.407099+00:00",
+  "ended_at": "2026-12-17T08:32:55.927095+00:00",
+  "duration_sec": 2347.52,
+  "peak_process_rss_mb": 2235.14,
+  "peak_accelerator_mb": 2352.04,
+  "device": {
+    "device_type": "cuda",
+    "device_name": "NVIDIA A100-SXM4-80GB",
+    "supports_bf16": true,
+    "supports_fp16": true,
+    "ram_total_gb": 167.05,
+    "vram_total_gb": 79.25,
+    "python_version": "3.13.18",
+    "torch_version": "2.14.1+cu130",
+    "transformers_version": "5.24.1"
+  }
+}

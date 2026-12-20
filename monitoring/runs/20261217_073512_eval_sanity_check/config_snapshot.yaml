@@ -1,0 +1,18 @@
+backbone: answerdotai/ModernBERT-base
+query_prefix: 'query: '
+passage_prefix: 'passage: '
+max_length: 256
+batch_size: 32
+matryoshka_dims:
+- 768
+- 512
+- 256
+- 128
+- 64
+retrieval_ks:
+- 1
+- 5
+- 10
+eval_data_dir: artifacts/data/eval
+model_dir: /Users/kunalverma/Developer/AI-Projects/TEX-EMBEDDING-MODEL/artifacts/models/sanity_check
+label: sanity_check

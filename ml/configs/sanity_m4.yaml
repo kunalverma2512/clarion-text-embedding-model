@@ -1,0 +1,19 @@
+run_name: sanity_m4
+backbone: answerdotai/ModernBERT-base
+query_prefix: "query: "
+passage_prefix: "passage: "
+max_length: 128
+matryoshka_dims: [768, 512, 256, 128, 64]
+temperature: 0.05
+batch_size: 8
+grad_cache: false
+epochs: 1
+learning_rate: 2.0e-5
+warmup_ratio: 0.1
+weight_decay: 0.01
+max_grad_norm: 1.0
+precision: "fp32"
+seed: 42
+data_dir: artifacts/data/sanity
+output_dir: artifacts/models/sanity_check
+log_every_steps: 10

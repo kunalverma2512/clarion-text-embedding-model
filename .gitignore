@@ -1,0 +1,49 @@
+# Python & environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS & editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Testing & coverage
+.coverage
+htmlcov/
+
+# Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Heavy ML data & model weights (keep directory placeholders & manifests)
+artifacts/*.zip
+artifacts/data/*/*
+!artifacts/data/*/.gitkeep
+artifacts/models/sanity_check/
+artifacts/models/**/tokenizer.json
+artifacts/models/**/*.safetensors
+artifacts/models/**/*.pt
+artifacts/models/**/*.pth
+artifacts/models/**/*.bin
+artifacts/models/**/*.onnx
+artifacts/models/**/*.h5
+!artifacts/models/**/manifest.json
+!artifacts/models/**/.gitkeep
+
+# Note: monitoring/ is intentionally tracked so run logs, metrics, and reports are preserved.

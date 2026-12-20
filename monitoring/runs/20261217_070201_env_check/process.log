@@ -1,0 +1,5 @@
+2026-12-17 12:32:01 | INFO | Run initialized: run_id=20261217_070201_env_check device=mps (Apple Silicon MPS (arm64))
+2026-12-17 12:32:01 | INFO | Verified AutoTokenizer=AutoTokenizer, ModernBertModel=ModernBertModel
+2026-12-17 12:32:01 | INFO | transformers version=5.27.1, torch version=2.15.0
+2026-12-17 12:32:01 | INFO | Accelerator tensor check passed: shape=(128, 768) time_ms=246.63
+2026-12-17 12:32:01 | INFO | Run finalized: status=completed duration=0.251s peak_rss_mb=490.31

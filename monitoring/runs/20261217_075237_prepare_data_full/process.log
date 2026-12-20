@@ -1,0 +1,7 @@
+2026-12-17 07:52:37 | INFO | Run initialized: run_id=20261217_075237_prepare_data_full device=cpu (x86_64)
+2026-12-17 07:52:37 | INFO | Building 'full' training split: AllNLI=50000 + MS MARCO=75000
+2026-12-17 07:53:07 | INFO | MS MARCO (train): collected 75000 rows and 10000 pool passages (use_row_negatives_first=True).
+2026-12-17 07:53:33 | INFO | MS MARCO (train) complete: triplets=75000, row_hard_negs=74988, bm25_fallbacks=12
+2026-12-17 07:53:42 | INFO | MS MARCO (validation): collected 1000 rows and 8000 pool passages (use_row_negatives_first=True).
+2026-12-17 07:53:42 | INFO | MS MARCO (validation) complete: triplets=1000, row_hard_negs=1000, bm25_fallbacks=0
+2026-12-17 07:53:43 | INFO | Run finalized: status=completed duration=66.056s peak_rss_mb=1619.95

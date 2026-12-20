@@ -1,0 +1,22 @@
+{
+  "run_id": "20261217_071234_eval_baseline",
+  "stage": "eval_baseline",
+  "status": "completed",
+  "error": null,
+  "started_at": "2026-12-17T07:12:34.063751+00:00",
+  "ended_at": "2026-12-17T07:14:25.483022+00:00",
+  "duration_sec": 111.419,
+  "peak_process_rss_mb": 535.67,
+  "peak_accelerator_mb": 568.88,
+  "device": {
+    "device_type": "mps",
+    "device_name": "Apple Silicon MPS (arm64)",
+    "supports_bf16": true,
+    "supports_fp16": true,
+    "ram_total_gb": 16.0,
+    "vram_total_gb": null,
+    "python_version": "3.11.15",
+    "torch_version": "2.15.0",
+    "transformers_version": "5.27.1"
+  }
+}

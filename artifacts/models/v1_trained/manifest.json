@@ -1,0 +1,20 @@
+{
+  "backbone_name": "answerdotai/ModernBERT-base",
+  "hidden_size": 768,
+  "query_prefix": "query: ",
+  "passage_prefix": "passage: ",
+  "matryoshka_dims": [
+    768,
+    512,
+    256,
+    128,
+    64
+  ],
+  "pooling": "attention_masked_mean",
+  "normalize": "l2",
+  "trained": true,
+  "run_id": "20261217_075348_train_full_colab_a100",
+  "epoch": 1,
+  "global_step": 976,
+  "best_val_loss": 0.55633
+}

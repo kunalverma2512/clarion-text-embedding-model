@@ -1,0 +1,3 @@
+2026-12-17 13:05:12 | INFO | Run initialized: run_id=20261217_073512_eval_sanity_check device=mps (Apple Silicon MPS (arm64))
+2026-12-17 13:05:12 | INFO | Loading trained artifact from /Users/kunalverma/Developer/AI-Projects/TEX-EMBEDDING-MODEL/artifacts/models/sanity_check onto mps...
+2026-12-17 13:06:40 | INFO | Run finalized: status=completed duration=87.872s peak_rss_mb=761.00

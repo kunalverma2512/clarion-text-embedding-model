@@ -1,0 +1,4 @@
+mode: sanity
+seed: 42
+force: false
+artifacts_data_dir: /Users/kunalverma/Developer/AI-Projects/TEX-EMBEDDING-MODEL/artifacts/data

@@ -1,0 +1,1 @@
+{"timestamp": "2026-12-17T07:02:01.908261+00:00", "step": 1, "matmul_time_ms": 246.63, "output_norm_mean": 767.7917, "modernbert_import_ok": true, "memory": {"process_rss_mb": 490.31, "mps_allocated_mb": 3.0, "mps_driver_mb": 40.47}}

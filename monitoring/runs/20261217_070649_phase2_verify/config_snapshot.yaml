@@ -1,0 +1,12 @@
+stage: phase2_verify
+backbone: tiny-modernbert (offline verification)
+hidden_size: 64
+num_hidden_layers: 2
+num_attention_heads: 4
+matryoshka_dims:
+- 64
+- 32
+- 16
+temperature: 0.05
+steps: 5
+lr: 0.001

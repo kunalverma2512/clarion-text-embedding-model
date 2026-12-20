@@ -1,0 +1,22 @@
+{
+  "run_id": "20261217_075237_prepare_data_full",
+  "stage": "prepare_data_full",
+  "status": "completed",
+  "error": null,
+  "started_at": "2026-12-17T07:52:37.840648+00:00",
+  "ended_at": "2026-12-17T07:53:43.897020+00:00",
+  "duration_sec": 66.056,
+  "peak_process_rss_mb": 1619.95,
+  "peak_accelerator_mb": 0.0,
+  "device": {
+    "device_type": "cpu",
+    "device_name": "x86_64",
+    "supports_bf16": false,
+    "supports_fp16": false,
+    "ram_total_gb": 167.05,
+    "vram_total_gb": null,
+    "python_version": "3.13.18",
+    "torch_version": "2.14.1+cu130",
+    "transformers_version": "5.24.1"
+  }
+}

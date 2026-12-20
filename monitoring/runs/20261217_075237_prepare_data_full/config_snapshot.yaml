@@ -1,0 +1,4 @@
+mode: full
+seed: 42
+force: false
+artifacts_data_dir: /content/TEX-EMBEDDING-MODEL/artifacts/data

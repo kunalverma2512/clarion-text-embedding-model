@@ -1,0 +1,25 @@
+run_name: train_full_colab_a100
+backbone: answerdotai/ModernBERT-base
+query_prefix: 'query: '
+passage_prefix: 'passage: '
+max_length: 256
+matryoshka_dims:
+- 768
+- 512
+- 256
+- 128
+- 64
+temperature: 0.05
+batch_size: 128
+grad_cache: true
+grad_cache_chunk_size: 32
+epochs: 2
+learning_rate: 2.0e-05
+warmup_ratio: 0.1
+weight_decay: 0.01
+max_grad_norm: 1.0
+precision: bf16
+seed: 42
+data_dir: artifacts/data/full
+output_dir: artifacts/models/v1_trained
+log_every_steps: 25

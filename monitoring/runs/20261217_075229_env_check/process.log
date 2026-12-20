@@ -1,0 +1,5 @@
+2026-12-17 07:52:29 | INFO | Run initialized: run_id=20261217_075229_env_check device=cuda (NVIDIA A100-SXM4-80GB)
+2026-12-17 07:52:29 | INFO | Verified AutoTokenizer=AutoTokenizer, ModernBertModel=ModernBertModel
+2026-12-17 07:52:29 | INFO | transformers version=5.24.1, torch version=2.14.1+cu130
+2026-12-17 07:52:30 | INFO | Accelerator tensor check passed: shape=(128, 768) time_ms=474.899
+2026-12-17 07:52:30 | INFO | Run finalized: status=completed duration=0.58s peak_rss_mb=1073.93
