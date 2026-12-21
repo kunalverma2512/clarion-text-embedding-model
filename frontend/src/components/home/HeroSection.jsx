@@ -48,7 +48,6 @@ export default function HeroSection() {
         >
           <MediaSlot
             variant="hero-sunlit"
-            slotLabel="Hero Backdrop"
             className="flex flex-1 flex-col justify-between p-6 pt-28 sm:p-10 sm:pt-32 lg:p-14 lg:pt-36"
           >
             <div className="max-w-4xl">

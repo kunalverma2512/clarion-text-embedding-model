@@ -28,6 +28,7 @@ export const SITE_CONFIG = {
       'Built from scratch without SentenceTransformers training wrappers',
     ],
     githubUrl: 'https://github.com/kunalverma2512',
+    repoUrl: 'https://github.com/kunalverma2512/clarion-text-embedding-model',
     linkedinUrl: 'https://www.linkedin.com/in/kunal-verma-596a76287/',
     repoNote: 'clarion-text-embedding-model / Clarion-E1 v1_trained',
   },
